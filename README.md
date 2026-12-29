@@ -124,9 +124,6 @@ Email-Automation-System/
 │
 ├── 📄 Email.py
 ├── 📄 README.md
-├── 📄 requirements.txt
-├── 📄 .gitignore
-└── 📄 email_logs.log
 ```
 
 *Note: The log file may be generated automatically when the application runs.*
