@@ -158,5 +158,3 @@ This project demonstrates practical applications of Python programming:
 ---
 
 ⭐ *If you find this project useful, consider giving the repository a star!*
-
-*Built with Python 🐍 and a passion for automation.*
